@@ -1,0 +1,9 @@
+services:
+  spark-app:
+    build: .
+    container_name: spark-app
+    volumes:
+      - .:/app
+    ports:
+      - "4040:4040"
+    command: tail -f /dev/null
